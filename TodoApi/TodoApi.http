@@ -1,0 +1,21 @@
+@TodoApi_HostAddress = https://localhost:7267
+
+POST {{TodoApi_HostAddress}}/todoitems
+Content-Type: application/json
+
+{
+  "name" : "The Hobbit",
+  "IsComplete" : true
+}
+
+###
+
+POST {{TodoApi_HostAddress}}/todoitems
+Content-Type: application/json
+
+{
+  "name" : "Lego Batman",
+  "IsComplete": true
+}
+
+###
